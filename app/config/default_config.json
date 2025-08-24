@@ -1,0 +1,18 @@
+{
+  "plex_db_path": "/mnt/.ix-apps/app_mounts/plex/config/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db",
+  "csv_file": "/mnt/nvme-pool-2T/macky-work/02-analyze-plex/enhanced_plex_movies.csv",
+  "ollama_url": "http://localhost:11434",
+  "model": "phi3:mini",
+  "log_file": "./plexautoscan.log",
+  "exemptions_file": "./explicit_exemptions.json",
+  "plex_url": "http://localhost:32400",
+  "schedule_hours": [
+    6,
+    18
+  ],
+  "enabled": true,
+  "test_mode": true,
+  "max_movies_per_run": 5,
+  "plex_token": "YOUR_PLEX_TOKEN_HERE",
+  "full_scan_day": "monday"
+}

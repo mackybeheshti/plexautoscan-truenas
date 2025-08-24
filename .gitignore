@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Logs
+*.log
+logs/
+plexautoscan.log
+
+# Configuration (runtime)
+plexautoscan_config.json
+explicit_exemptions.json
+processed_movies.json
+scan_stats.json
+scan_summary.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test data
+test_data/
+*.csv
+
+# Backups
+backups/
+*.backup
+*.bak
+
+# TrueNAS build artifacts
+*.tar.gz
+build/
+truenas-build/
+
+# Temporary files
+tmp/
+temp/

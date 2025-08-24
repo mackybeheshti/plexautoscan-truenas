@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  plexautoscan:
+    build: .
+    container_name: plexautoscan
+    ports:
+      - "8585:8000"
+    volumes:
+      - ./config:/app/config
+      - ./logs:/logs
+      - /path/to/plex/database:/plex_db:ro
+    environment:
+      - PLEX_URL=http://plex:32400
+      - PLEX_TOKEN=${PLEX_TOKEN}
+      - OLLAMA_URL=http://ollama:11434
+    networks:
+      - plex-network
+    restart: unless-stopped
+
+networks:
+  plex-network:
+    external: true
